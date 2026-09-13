@@ -417,73 +417,7 @@ Applied AI work spanning **healthcare, HR, finance, education, and supply chain*
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Open+to+AI+engineering+roles+and+collaborations;Consulting+on+LLM+agents%2C+RAG+and+MLOps;Always+happy+to+talk+applied+AI" alt="Call to action" />
 
 
-<!-- ══════════════════════════ PINNED & FEATURED REPOSITORIES ══════════════════════════ -->
-<div align="center">
-
-## 📌 Featured & Pinned Repositories
-
-<table>
-<tr>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar/SupplyMindAI">
-  <img src="https://img.shields.io/badge/SupplyMind%20AI-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
-</a><br/><br/>
-<b>📦 SupplyMind AI</b><br/>
-Enterprise Supply Chain & Demand Forecasting Platform (XGBoost, SHAP, RAG)<br/><br/>
-</td>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar/Eva-AI">
-  <img src="https://img.shields.io/badge/Eva--AI-00F0FF?style=for-the-badge&logo=openai&logoColor=black"/>
-</a><br/><br/>
-<b>🤖 Eva-AI</b><br/>
-Multi-Model AI Gateway & Intelligent Model Router Engine<br/><br/>
-</td>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar">
-  <img src="https://img.shields.io/badge/Wajehni-10B981?style=for-the-badge&logo=gradium&logoColor=white"/>
-</a><br/><br/>
-<b>🎓 Wajehni</b><br/>
-AI Educational Guidance & Adaptive Learning Platform<br/><br/>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar/Dawrly">
-  <img src="https://img.shields.io/badge/Dawrly-3B82F6?style=for-the-badge&logo=search&logoColor=white"/>
-</a><br/><br/>
-<b>🌐 Dawrly</b><br/>
-AI Search & Discovery Infrastructure Platform<br/><br/>
-</td>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar/trio-lms">
-  <img src="https://img.shields.io/badge/Trio--LMS-F59E0B?style=for-the-badge&logo=react&logoColor=black"/>
-</a><br/><br/>
-<b>📚 Trio LMS</b><br/>
-Comprehensive Learning Management System Suite<br/><br/>
-</td>
-<td width="33%" align="center">
-<br/>
-<a href="https://github.com/IbrahimAbdelsattar/tea-tec">
-  <img src="https://img.shields.io/badge/TeaTec-EC4899?style=for-the-badge&logo=android&logoColor=white"/>
-</a><br/><br/>
-<b>📱 TeaTec</b><br/>
-Mobile Educational Platform & Interactive Learning App<br/><br/>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<br/>
-
-<a href="https://ibrahim-abdelsattar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=0D1117&labelColor=0D1117" alt="Portfolio" /></a>
+alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ibrahim-abdelsattar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
 <a href="mailto:ibrahimabdelsattar042@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
 <a href="https://discord.gg/eng_hema"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" /></a>
