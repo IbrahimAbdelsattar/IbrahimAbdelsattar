@@ -16,6 +16,22 @@ I'm a Full Stack AI Engineer at EFS in Cairo. I build the whole product myself w
 
 **[Portfolio](https://www.ibrahim-abdelsattar.cloud/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ibrahim-abdelsattar/)** &nbsp;·&nbsp; **[Kaggle](https://www.kaggle.com/ibrahimabdelsattar10)** &nbsp;·&nbsp; **[Email](mailto:ibrahimabdelsattar042@gmail.com)**
 
+<p>
+<a href="https://github.com/IbrahimAbdelsattar?tab=overview">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=dark&amp;size=mobile&amp;motion=off">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=light&amp;size=mobile&amp;motion=off">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=dark&amp;size=desktop&amp;motion=off">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=light&amp;size=desktop&amp;motion=off">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=dark&amp;size=mobile">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=light&amp;size=mobile">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=dark&amp;size=desktop">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=light&amp;size=desktop">
+  <img src="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=days&amp;theme=dark&amp;size=desktop" width="100%" alt="Live: my GitHub contributions for each of the last 14 days, my total today and my current streak.">
+</picture>
+</a>
+</p>
+
 ## Selected work
 
 <p align="center">
@@ -31,39 +47,81 @@ I'm a Full Stack AI Engineer at EFS in Cairo. I build the whole product myself w
 
 Some of these run on private code, so their cards open a case study. [Browse every project](https://www.ibrahim-abdelsattar.cloud/projects).
 
-## What I build with
+## Skills and technologies
 
-| Layer | Tools |
-|:--|:--|
-| **Data** | Python, SQL, PostgreSQL, pgvector, MySQL, Redis, ChromaDB, Pandas |
-| **Model** | PyTorch, Hugging Face Transformers, LangGraph, LangChain, XGBoost, scikit-learn |
-| **API** | FastAPI, ASP.NET Core, Express, Celery |
-| **Interface** | TypeScript, React, Next.js, Three.js, Tailwind CSS, Kotlin, Flutter |
-| **Deploy** | Docker, GitHub Actions, Dokploy, Traefik, Google Cloud, Vercel, Supabase |
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,java,kotlin,r&theme=dark" alt="Languages" />
+
+<br/>
+
+**AI · Machine Learning · LLMs**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,anaconda&theme=dark" alt="ML frameworks" />
+<br/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=0D1117" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0D1117" alt="Transformers" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0D1117" alt="LangGraph" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0D1117" alt="LangChain" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&labelColor=0D1117" alt="RAG" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white&labelColor=0D1117" alt="MLflow" />
+<img src="https://img.shields.io/badge/MediaPipe-00A6FB?style=flat-square&logo=google&logoColor=white&labelColor=0D1117" alt="MediaPipe" />
+<img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&labelColor=0D1117" alt="XGBoost" />
+
+<br/>
+
+**Backend & APIs**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,dotnet,nodejs,express&theme=dark" alt="Backend" />
+
+<br/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,html,css&theme=dark" alt="Frontend" />
+
+<br/>
+
+**Data & Storage**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,supabase&theme=dark" alt="Databases" />
+<br/>
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0D1117" alt="pgvector" />
+<img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white&labelColor=0D1117" alt="Neo4j" />
+<img src="https://img.shields.io/badge/ChromaDB-FC521F?style=flat-square&labelColor=0D1117" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black&labelColor=0D1117" alt="Power BI" />
+
+<br/>
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,aws,azure,vercel,netlify,linux,git&theme=dark" alt="DevOps" />
+<br/>
+<img src="https://img.shields.io/badge/Dokploy-2E5E99?style=flat-square&labelColor=0D1117" alt="Dokploy" />
+<img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white&labelColor=0D1117" alt="Traefik" />
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white&labelColor=0D1117" alt="Google Cloud" />
+
+</div>
 
 ## The last year
 
 <p>
+<a href="https://github.com/IbrahimAbdelsattar?tab=overview">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skyline-mobile-dark-still.svg">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skyline-mobile-light-still.svg">
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/skyline-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/skyline-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/skyline-dark-still.svg">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/skyline-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg">
-  <img src="assets/skyline-dark.svg" width="100%" alt="A 3D skyline of my GitHub contributions over the last year, redrawn every day.">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=dark&amp;size=mobile&amp;motion=off">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=light&amp;size=mobile&amp;motion=off">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=dark&amp;size=desktop&amp;motion=off">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=light&amp;size=desktop&amp;motion=off">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=dark&amp;size=mobile">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=light&amp;size=mobile">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=dark&amp;size=desktop">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=light&amp;size=desktop">
+  <img src="https://www.ibrahim-abdelsattar.cloud/api/skyline?view=year&amp;theme=dark&amp;size=desktop" width="100%" alt="Live 3D skyline of my GitHub contributions over the last year, built week by week up to today.">
 </picture>
+</a>
 </p>
-
-Recently pushed:
-
-<!-- recent:start -->
-- [Ibrahim-Portfolio](https://github.com/IbrahimAbdelsattar/Ibrahim-Portfolio), TypeScript, 21 Dec 2026
-- [SupplyMindAI](https://github.com/IbrahimAbdelsattar/SupplyMindAI), Jupyter Notebook, 26 Nov 2026
-- [employee-management-system](https://github.com/IbrahimAbdelsattar/employee-management-system), TypeScript, 28 Oct 2026
-<!-- recent:end -->
 
 ## Background
 
@@ -98,4 +156,4 @@ Recently pushed:
 
 I'm happy to talk about AI engineering roles, LLM agents, retrieval systems and getting models into production. [Send me an email](mailto:ibrahimabdelsattar042@gmail.com).
 
-<sub>The artwork here is 3D geometry baked into SVG by the Python in [scripts](scripts).</sub>
+<sub>The artwork is 3D geometry baked into SVG by the Python in [scripts](scripts). The contribution charts are drawn live by [an endpoint on my portfolio](https://github.com/IbrahimAbdelsattar/Ibrahim-Portfolio/blob/main/api/skyline.ts).</sub>

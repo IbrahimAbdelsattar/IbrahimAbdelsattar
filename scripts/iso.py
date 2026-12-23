@@ -17,20 +17,13 @@ THEMES = {
         bg0="#091B31", bg1="#0F2A4B", line="#244873", ink="#E7F0FA", body="#A9C4E0",
         mute="#7BA4D0", edge="#7BA4D0", top="#24507F", left="#0F2C50", right="#193F6B",
         glass="#2E5E99", hi="#E7F0FA", hiL="#7BA4D0", hiR="#B4CEE8", grid="#1B3A60",
-        sig="#FFB46A", sigL="#B8722F", sigR="#E0924A",
-        side="#123A69", s0="#14304F", s1="#25507F", s2="#3F74AE", s3="#7BA4D0", s4="#E7F0FA"),
+        sig="#FFB46A", sigL="#B8722F", sigR="#E0924A"),
     "light": dict(
         bg0="#F6FAFE", bg1="#E3EDF8", line="#C3D6EA", ink="#0D2440", body="#38587C",
         mute="#4A73A3", edge="#2E5E99", top="#FFFFFF", left="#A9C5E3", right="#CBDDF0",
         glass="#BCD3EB", hi="#2E5E99", hiL="#163A66", hiR="#224C80", grid="#CFDFF0",
-        sig="#E8752B", sigL="#A94C12", sigR="#CB5F1C",
-        side="#3E6AA0", s0="#D8E5F3", s1="#A9C5E3", s2="#7BA4D0", s3="#2E5E99", s4="#0D2440"),
+        sig="#E8752B", sigL="#A94C12", sigR="#CB5F1C"),
 }
-
-
-def mix(a, b, k):
-    """Blend hex colour a towards b by k (0..1)."""
-    return "#" + "".join(f"{round(int(a[i:i + 2], 16) * (1 - k) + int(b[i:i + 2], 16) * k):02X}" for i in (1, 3, 5))
 
 
 class Cam:
